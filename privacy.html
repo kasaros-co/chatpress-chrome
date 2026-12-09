@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatPress Privacy Policy</title>
+<style>
+  :root {
+    --bg: #eceef1; --panel: #ffffff; --text: #1f2328; --muted: #6b7280; --line: #e3e6ea;
+    --accent: #0f8a6c; --accent-soft: #e7f6f1; --on-accent: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1b1d21; --panel: #24272c; --text: #e6e8eb; --muted: #9aa1ab; --line: #34383f;
+      --accent: #19a882; --accent-soft: #0f2e26; --on-accent: #0b1a15;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 32px 28px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; color: var(--muted); font-size: 15px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 20px 0 4px; }
+  .date { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
+  .summary { background: var(--accent-soft); border-radius: 12px; padding: 14px 18px; margin-bottom: 28px; }
+  .summary p { margin: 0; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  p, li { margin: 0 0 8px; }
+  ul { padding-left: 22px; margin: 0 0 8px; }
+  a { color: var(--accent); }
+  code { font-size: 14px; }
+  @media (max-width: 480px) { .card { padding: 24px 18px; } h1 { font-size: 23px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="brand">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+        <rect width="28" height="28" rx="7" fill="var(--accent)"/>
+        <path d="M9 7.5h7l4 4V20a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 8 20V9a1.5 1.5 0 0 1 1-1.5z" fill="none" stroke="var(--on-accent)" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M11 15h6M11 18h4" stroke="var(--on-accent)" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      ChatPress
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="date">Last updated: December 8, 2026</p>
+
+    <div class="summary">
+      <p><strong>In short:</strong> ChatPress turns your ChatGPT conversations into documents entirely inside your browser. Your conversations are never sent to us or to anyone else. We have no servers that receive them, no analytics and no tracking.</p>
+    </div>
+
+    <h2>What ChatPress reads</h2>
+    <p>When you click <em>Export</em>, ChatPress reads the conversation that is open in your ChatGPT tab (text, code, tables and images) so it can build a preview and the file you download. It only runs on <code>chatgpt.com</code> and <code>chat.openai.com</code>, and only reads the conversation you choose to export. Images shown in the conversation may be fetched from OpenAI's image hosts (<code>*.oaiusercontent.com</code>) so they can be included in your file.</p>
+
+    <h2>What is stored, and where</h2>
+    <ul>
+      <li><strong>Recent exports:</strong> the last few conversations you exported (up to 8) are kept in your browser's local extension storage, so the preview can reopen them. Older ones are deleted automatically. Removing the extension deletes them all.</li>
+      <li><strong>Settings:</strong> your theme, font and layout choices are saved in your browser.</li>
+      <li><strong>Pro license:</strong> if you activate Pro, your license key and the email address it was issued to are saved in your browser and in Chrome sync storage, so Pro also works on your other computers signed in to the same Chrome account. The key is verified offline; it is not sent anywhere.</li>
+      <li><strong>Free trial counter:</strong> the number of Pro trials used is saved in your browser and Chrome sync storage.</li>
+    </ul>
+    <p>None of this leaves your browser except through Chrome's own sync feature, which is controlled by your Google account settings.</p>
+
+    <h2>What we never do</h2>
+    <ul>
+      <li>We do not collect, transmit, sell or share your conversations or browsing activity.</li>
+      <li>We do not use analytics, advertising or tracking code.</li>
+      <li>We do not use your data for anything other than creating the documents you ask for.</li>
+    </ul>
+
+    <h2>Purchases</h2>
+    <p>Pro is sold through Ko-fi. Payments are processed by Ko-fi and its payment providers (Stripe or PayPal); we never see your card details. After a purchase, Ko-fi sends us your email address, name, order ID and amount so we can generate your license key and email it to you. We keep this order record only to deliver your key and to resend it if you lose it. We do not use it for marketing. You can ask us to delete it at any time by replying to your license email.</p>
+
+    <h2>Optional links</h2>
+    <ul>
+      <li><strong>Feedback form:</strong> if you open the feedback link, or the short form shown after you uninstall, it opens a Google Form. Filling it in is optional and anonymous unless you choose to include contact details.</li>
+      <li><strong>HTML exports:</strong> an HTML file you export may load fonts from Google Fonts when you open that file later.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>ChatPress is not directed at children under 13 and does not knowingly collect information from them.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we will update this page and the date above.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy? Reply to your license email, or contact us through our <a href="https://ko-fi.com/s/ab013f3f9e">Ko-fi page</a>.</p>
+  </div>
+</main>
+</body>
+</html>
